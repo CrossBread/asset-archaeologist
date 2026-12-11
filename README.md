@@ -56,6 +56,15 @@ $ asset-archaeologist find "a red apple" "a birthday cake" "pizza" -k 2
 *Pictures: [Kenney Food Kit](https://www.kenney.nl/assets/food-kit) by Kenney (www.kenney.nl),
 CC0. Rendered by Asset Archaeologist.*
 
+In the browser, searching "projectile launchers" across a whole library of packs:
+
+![Search results for "projectile launchers": missile launchers, rockets, cannons and turrets from many packs](docs/search-projectile-launchers.webp)
+
+Click any model to see its five views, size, triangles and tags. **More like this** finds
+look-alikes from every pack, starting from that one model:
+
+![A truck's detail panel with its five views and the More like this button](docs/more-like-this.webp)
+
 ## Why it helps
 
 - **Agents use your art.** A batch API and command line let an agent send many searches in one
